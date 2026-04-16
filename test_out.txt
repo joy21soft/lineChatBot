@@ -1,0 +1,20 @@
+Surface: 私
+Feature: UnidicFeatures26(pos1='代名詞', pos2='*', pos3='*', pos4='*', cType='*', cForm='*', lForm='ワタクシ', lemma='私-代名詞', orth='私', pron='ワタクシ', orthBase='私', pronBase='ワタクシ', goshu='和', iType='*', iForm='*', fType='*', fForm='*', kana='ワタクシ', kanaBase='ワタクシ', form='ワタクシ', formBase='ワタクシ', iConType='*', fConType='*', aType='0', aConType='*', aModeType='*')
+Kana: ワタクシ
+---
+Surface: は
+Feature: UnidicFeatures26(pos1='助詞', pos2='係助詞', pos3='*', pos4='*', cType='*', cForm='*', lForm='ハ', lemma='は', orth='は', pron='ワ', orthBase='は', pronBase='ワ', goshu='和', iType='*', iForm='*', fType='*', fForm='*', kana='ハ', kanaBase='ハ', form='ハ', formBase='ハ', iConType='*', fConType='*', aType='*', aConType='動詞%F2@0,名詞%F1,形容詞%F2@-1', aModeType='*')
+Kana: ハ
+---
+Surface: 学生
+Feature: UnidicFeatures26(pos1='名詞', pos2='普通名詞', pos3='一般', pos4='*', cType='*', cForm='*', lForm='ガクセイ', lemma='学生', orth='学生', pron='ガクセー', orthBase='学生', pronBase='ガクセー', goshu='漢', iType='*', iForm='*', fType='*', fForm='*', kana='ガクセイ', kanaBase='ガクセイ', form='ガクセイ', formBase='ガクセイ', iConType='*', fConType='*', aType='0', aConType='C2', aModeType='*')
+Kana: ガクセイ
+---
+Surface: です
+Feature: UnidicFeatures26(pos1='助動詞', pos2='*', pos3='*', pos4='*', cType='助動詞-デス', cForm='終止形-一般', lForm='デス', lemma='です', orth='です', pron='デス', orthBase='です', pronBase='デス', goshu='和', iType='*', iForm='*', fType='*', fForm='*', kana='デス', kanaBase='デス', form='デス', formBase='デス', iConType='*', fConType='*', aType='*', aConType='形容詞%F2@-1,動詞%F2@0,名詞%F2@1', aModeType='*')
+Kana: デス
+---
+Surface: 。
+Feature: UnidicFeatures26(pos1='補助記号', pos2='句点', pos3='*', pos4='*', cType='*', cForm='*', lForm='', lemma='。', orth='。', pron='', orthBase='。', pronBase='', goshu='記号', iType='*', iForm='*', fType='*', fForm='*', kana='', kanaBase='', form='', formBase='', iConType='*', fConType='*', aType='*', aConType='*', aModeType='*')
+Kana: 
+---
